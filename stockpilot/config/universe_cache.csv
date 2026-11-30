@@ -98,6 +98,7 @@ AKASH,Akash Infra-Projects Limited,INE737W01013
 AKCAPIT,AK Capital Services Limited,INE701G01012
 AKG,Akg Exim Limited,INE00Y801016
 AKSHAR,Akshar Spintex Limited,INE256Z01025
+AKSHARCHEM,AksharChem India Limited,INE542B01011
 AKUMS,Akums Drugs and Pharmaceuticals Limited,INE09XN01023
 ALANKIT,Alankit Limited,INE914E01040
 ALBERTDAVD,Albert David Limited,INE155C01010
@@ -495,6 +496,7 @@ CRYSTALCP,Crystal Crop Protection Limited,INE101P01016
 CSBBANK,CSB Bank Limited,INE679A01013
 CSLFINANCE,CSL Finance Limited,INE718F01018
 CSM,CSM Technologies Limited,INE0ZK601013
+CTE,Cambridge Technology Enterprises Limited,INE627H01017
 CUB,City Union Bank Limited,INE491A01021
 CUMMINSIND,Cummins India Limited,INE298A01020
 CUPID,Cupid Limited,INE509F01029
@@ -1003,7 +1005,7 @@ INSECTICID,Insecticides (India) Limited,INE070I01018
 INSPIRISYS,Inspirisys Solutions Limited,INE020G01017
 INTELLECT,Intellect Design Arena Limited,INE306R01017
 INTENTECH,Intense Technologies Limited,INE781A01025
-INTERARCH,Interarch Building Solutions Limited,INE00M901018
+INTERARCH,Interarch Building Solutions Limited,INE00M901026
 INTLCONV,International Conveyors Limited,INE575C01027
 INVENTURE,Inventure Growth & Securities Limited,INE878H01024
 INVPRECQ,Investment & Precision Castings Limited,INE155E01016
@@ -1171,6 +1173,7 @@ KOKUYOCMLN,Kokuyo Camlin Limited,INE760A01029
 KOLTEPATIL,Kolte - Patil Developers Limited,INE094I01018
 KOPRAN,Kopran Limited,INE082A01010
 KOTAKBANK,Kotak Mahindra Bank Limited,INE237A01036
+KOTARISUG,Kothari Sugars And Chemicals Limited,INE419A01022
 KOTHARIPET,Kothari Petrochemicals Limited,INE720A01015
 KOTHARIPRO,Kothari Products Limited,INE823A01017
 KOTIC,Kothari Industrial Corporation Limited,INE972A01020
@@ -1192,6 +1195,7 @@ KRITI,Kriti Industries (India) Limited,INE479D01038
 KRITIKA,Kritika Wires Limited,INE00Z501029
 KRITINUT,Kriti Nutrients Limited,INE798K01010
 KRN,KRN Heat Exchanger and Refrigeration Limited,INE0Q3J01015
+KRONOX,Kronox Lab Sciences Limited,INE0ATZ01017
 KROSS,Kross Limited,INE0O6601022
 KRSNAA,Krsnaa Diagnostics Limited,INE08LI01020
 KRYSTAL,Krystal Integrated Services Limited,INE0QN801017
@@ -1360,6 +1364,7 @@ MICEL,MIC Electronics Limited,INE287C01037
 MIDHANI,Mishra Dhatu Nigam Limited,INE099Z01011
 MIIL,Meghna Infracon Infrastructure Limited,INE898Q01015
 MILKYMIST,Milky Mist Dairy Food Limited,INE00IT01020
+MINALIND,Minal Industries Limited,INE097E01028
 MINDACORP,Minda Corporation Limited,INE842C01021
 MINDTECK,Mindteck (India) Limited,INE110B01017
 MIRZAINT,Mirza International Limited,INE771A01026
@@ -1396,6 +1401,7 @@ MOTHERSON,Samvardhana Motherson International Limited,INE775A01035
 MOTILALOFS,Motilal Oswal Financial Services Limited,INE338I01027
 MOTISONS,Motisons Jewellers Limited,INE0FRK01020
 MOTOGENFIN,The Motor & General Finance Limited,INE861B01023
+MPDL,MPDL Limited,INE493H01014
 MPHASIS,MphasiS Limited,INE356A01018
 MPIMANIPAL,Manipal Payment and Identity Solutions Limited,INE241U01028
 MPSLTD,MPS Limited,INE943D01017
@@ -1422,6 +1428,7 @@ MUTHOOTMF,Muthoot Microfin Limited,INE046W01019
 MVELECTRO,MV Electrosystems Limited,INE0OWZ01020
 MVGJL,Manoj Vaibhav Gems N Jewellers Limited,INE0KNT01012
 MWL,Mangalam Worldwide Limited,INE0JYY01029
+MYSORPETRO,Mysore Petro Chemicals Limited,INE741A01011
 NACLIND,NACL Industries Limited,INE295D01020
 NAGREEKCAP,Nagreeka Capital & Infrastructure Limited,INE245I01016
 NAGREEKEXP,Nagreeka Exports Limited,INE123B01028
@@ -1434,7 +1441,6 @@ NARMADA,Narmada Agrobase Limited,INE117Z01029
 NATCOPHARM,Natco Pharma Limited,INE987B01026
 NATHBIOGEN,Nath Bio-Genes (India) Limited,INE448G01010
 NATIONALUM,National Aluminium Company Limited,INE139A01034
-NATIONSTD,National Standard (India) Limited,INE166R01015
 NAUKRI,Info Edge (India) Limited,INE663F01032
 NAVA,NAVA LIMITED,INE725A01030
 NAVINFLUOR,Navin Fluorine International Limited,INE048G01026
@@ -1952,7 +1958,9 @@ SICALLOG,Sical Logistics Limited,INE075B01020
 SIEL,Superior Industrial Enterprises Limited,INE843L01012
 SIEMENS,Siemens Limited,INE003A01024
 SIGACHI,Sigachi Industries Limited,INE0D0K01022
+SIGIND,Signet Industries Limited,INE529F01035
 SIGMA,Sigma Solve Limited,INE0A0S01028
+SIGMAADV,SIGMA ADVANCED SYSTEMS LIMITED,INE933B01012
 SIGNATURE,Signatureglobal (India) Limited,INE903U01023
 SIGNPOST,Signpost India Limited,INE0KGZ01021
 SIKA,Sika Interplant Systems Limited,INE438E01032
@@ -2007,6 +2015,7 @@ SPARC,Sun Pharma Advanced Research Company Limited,INE232I01014
 SPCENET,Spacenet Enterprises India Limited,INE970N01027
 SPECIALITY,Speciality Restaurants Limited,INE247M01014
 SPECTRUM,Spectrum Electrical Industries Limited,INE01EO01010
+SPECTSTM,Spectrum Talent Management Limited,INE0OL001018
 SPELS,SPEL Semiconductor Limited,INE252A01019
 SPENCERS,Spencer's Retail Limited,INE020801028
 SPIC,Southern Petrochemicals Industries Corporation  Limited,INE147A01011
@@ -2079,6 +2088,7 @@ SUPREME,Supreme Holdings & Hospitality (India) Limited,INE822E01011
 SUPREMEIND,Supreme Industries Limited,INE195A01028
 SUPREMEINF,Supreme Infrastructure India Limited,INE550H01011
 SUPRIYA,Supriya Lifescience Limited,INE07RO01027
+SUPTANERY,Super Tannery Limited,INE460D01038
 SURAJEST,Suraj Estate Developers Limited,INE843S01025
 SURAJLTD,Suraj Limited,INE713C01016
 SURAKSHA,Suraksha Diagnostic Limited,INE877V01027
@@ -2097,6 +2107,7 @@ SVGLOBAL,S V Global Mill Limited,INE159L01013
 SVLL,Shree Vasu Logistics Limited,INE00CE01017
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,INE308E01029
 SWANCORP,SWAN CORP LIMITED,INE665A01038
+SWARAJ,Swaraj Suiting Limited,INE0GMR01016
 SWARAJENG,Swaraj Engines Limited,INE277A01016
 SWASTIKAIN,Swastika Infra Limited,INE1QJA01015
 SWELECTES,Swelect Energy Systems Limited,INE409B01013
@@ -2154,7 +2165,6 @@ TEMBO,Tembo Global Industries Limited,INE869Y01028
 TEMPSENS,Tempsens Instruments (India) Limited,INE1KZI01025
 TENNIND,Tenneco Clean Air India Limited,INE19RI01016
 TERAI,Terai Tea Company Limited,INE390D01011
-TERASOFT,Tera Software Limited,INE482B01010
 TEXINFRA,Texmaco Infrastructure & Holdings Limited,INE435C01024
 TEXMOPIPES,Texmo Pipes and Products Limited,INE141K01013
 TEXRAIL,Texmaco Rail & Engineering Limited,INE621L01012
@@ -2294,6 +2304,7 @@ VEDPOWER,Vedanta Power Limited,INE694L01019
 VEEDOL,Veedol Corporation Limited,INE484C01030
 VEEFIN,Veefin Solutions Limited,INE0Q0M01015
 VEEGALAND,Veegaland Developers Limited,INE1JTV01015
+VELJAN,Veljan Denison Limited,INE232E01013
 VENKEYS,Venky's (India) Limited,INE398A01010
 VENTIVE,Ventive Hospitality Limited,INE781S01027
 VENUSPIPES,Venus Pipes & Tubes Limited,INE0JA001018
