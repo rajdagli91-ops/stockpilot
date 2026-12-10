@@ -7,7 +7,6 @@ symbol,name,isin
 3PLAND,3P Land Holdings Limited,INE105C01023
 5PAISA,5Paisa Capital Limited,INE618L01018
 63MOONS,63 moons technologies limited,INE111B01023
-A2ZINFRA,A2Z Infra Engineering Limited,INE619I01012
 AAATECH,AAA Technologies Limited,INE0D0U01013
 AADHARHFC,Aadhar Housing Finance Limited,INE883F01010
 AAKASH,Aakash Exploration Services Limited,INE087Z01024
@@ -159,7 +158,6 @@ APOLSINHOT,Apollo Sindoori Hotels Limited,INE451F01024
 APOORVA,Apoorva Leasing Finance and Investment Company Limited,INE217S01014
 APTECHT,Aptech Limited,INE266F01018
 APTUS,Aptus Value Housing Finance India Limited,INE852O01025
-AQYLON,Aqylon Nexus Limited,INE416A01051
 ARCHIDPLY,Archidply Industries Limited,INE877I01016
 ARCHIES,Archies Limited,INE731A01020
 ARCIL,Asset Reconstruction Company (India) Limited,INE148G01016
@@ -487,7 +485,6 @@ CRAVATEX,Cravatex Limited,INE145E01017
 CREATIVEYE,Creative Eye Limited,INE230B01021
 CREDITACC,CREDITACCESS GRAMEEN LIMITED,INE741K01010
 CREST,Crest Ventures Limited,INE559D01011
-CRESTO,CRESTO TECHNO LIMITED,INE203Y01012
 CRISIL,Crisil Limited,INE007A01025
 CRIZAC,Crizac Limited,INE0S4R01014
 CROMPTON,Crompton Greaves Consumer Electricals Limited,INE299U01018
@@ -578,7 +575,6 @@ DNAMEDIA,Diligent Media Corporation Limited,INE016M01021
 DODLA,Dodla Dairy Limited,INE021O01019
 DOLATALGO,Dolat Algotech Limited,INE966A01022
 DOLLAR,Dollar Industries Limited,INE325C01035
-DOLLEX,Dollex Agrotech Limited,INE0JHH01011
 DOLPHIN,Dolphin Offshore Enterprises (India) Limited,INE920A01037
 DOMS,DOMS Industries Limited,INE321T01012
 DONEAR,Donear Industries Limited,INE668D01028
@@ -640,6 +636,7 @@ EMPIND,Empire Industries Limited,INE515H01014
 EMPOWER,Empower India Limited,INE507F01023
 EMSLIMITED,EMS Limited,INE0OV601013
 EMUDHRA,eMudhra Limited,INE01QM01018
+ENCUBE,Encube Ethicals Limited,INE302V01026
 ENDURANCE,Endurance Technologies Limited,INE913H01037
 ENERGYDEV,Energy Development Company Limited,INE306C01019
 ENGINERSIN,Engineers India Limited,INE510A01028
@@ -843,7 +840,6 @@ GVPTECH,GVP Infotech Limited,INE382T01030
 GVT&D,GE Vernova T&D India Limited,INE200A01026
 GYFTR,Gyftr Limited,INE724A01017
 HAL,Hindustan Aeronautics Limited,INE066F01020
-HALDER,Halder Venture Limited,INE115S01010
 HALDYNGL,Haldyn Glass Limited,INE506D01020
 HAPPSTMNDS,Happiest Minds Technologies Limited,INE419U01012
 HAPPYFORGE,Happy Forgings Limited,INE330T01021
@@ -1123,7 +1119,7 @@ KANCOTEA,Kanco Tea & Industries Limited,INE398L01017
 KANOHAR,Kanohar Electricals Limited,INE877D01025
 KANPRPLA,Kanpur Plastipack Limited,INE694E01014
 KANSAINER,Kansai Nerolac Paints Limited,INE531A01024
-KAPSTON,Kapston Services Limited,INE542Z01028
+KAPSTON,Kapston Services Limited,INE542Z01036
 KARAMTARA,Karamtara Engineering Limited,INE590T01012
 KARMAENG,Karma Energy Limited,INE725L01011
 KARURVYSYA,Karur Vysya Bank Limited,INE036D01028
@@ -1167,7 +1163,6 @@ KKCL,Kewal Kiran Clothing Limited,INE401H01017
 KLBRENG-B,Kilburn Engineering Limited,INE338F01015
 KMCSHIL,K M C Speciality Hospitals (India) Limited,INE879K01018
 KMEW,Knowledge Marine & Engineering Works Limited,INE0CJD01037
-KMSUGAR,K.M.Sugar Mills Limited,INE157H01023
 KNACK,Knack Packaging Limited,INE17QZ01016
 KNAGRI,KN Agri Resources Limited,INE0KNW01016
 KNRCON,KNR Constructions Limited,INE634I01029
@@ -1561,7 +1556,6 @@ ORIENTTECH,Orient Technologies Limited,INE0PPK01015
 ORIRAIL,Oriental Rail Infrastructure Limited,INE457G01029
 ORISSAMINE,The Orissa Minerals Development Company Limited,INE725E01024
 ORKLAINDIA,Orkla India Limited,INE16NZ01023
-ORTINGLOBE,ORTIN GLOBAL LIMITED,INE749B01020
 OSWALAGRO,Oswal Agro Mills Limited,INE142A01012
 OSWALGREEN,Oswal Greentech Limited,INE143A01010
 OSWALPUMPS,Oswal Pumps Limited,INE0BYP01024
@@ -1984,6 +1978,7 @@ SIS,SIS LIMITED,INE285J01028
 SIYSIL,Siyaram Silk Mills Limited,INE076B01028
 SJS,S.J.S. Enterprises Limited,INE284S01014
 SJVN,SJVN Limited,INE002L01015
+SKCIL,Shri Keshav Cements and Infra Limited,INE260E01014
 SKFINDIA,SKF India Limited,INE640A01023
 SKFINDUS,SKF India (Industrial) Limited,INE2J8701016
 SKIPPER,Skipper Limited,INE439E01022
@@ -2014,7 +2009,7 @@ SONATSOFTW,Sonata Software Limited,INE269A01021
 SOTL,Savita Oil Technologies Limited,INE035D01020
 SOUTHBANK,The South Indian Bank Limited,INE683A01023
 SOUTHWEST,South West Pinnacle Exploration Limited,INE980Y01015
-SPAL,S. P. Apparels Limited,INE212I01016
+SPAL,S. P. Apparels Limited,INE212I01024
 SPANDANA,Spandana Sphoorty Financial Limited,INE572J01011
 SPARC,Sun Pharma Advanced Research Company Limited,INE232I01014
 SPCENET,Spacenet Enterprises India Limited,INE970N01027
@@ -2207,7 +2202,6 @@ TMCV,Tata Motors Limited,INE1TAE01010
 TMPV,Tata Motors Passenger Vehicles Limited,INE155A01022
 TNPETRO,Tamilnadu PetroProducts Limited,INE148A01019
 TNPL,Tamil Nadu Newsprint & Papers Limited,INE107A01015
-TOKYOPLAST,Tokyo Plast International Limited,INE932C01012
 TOLINS,Tolins Tyres Limited,INE0RWQ01014
 TONBO,Tonbo Imaging India Limited,INE0LDG01026
 TORNTPHARM,Torrent Pharmaceuticals Limited,INE685A01028
@@ -2232,7 +2226,6 @@ TRITONV,Triton Valves Limited,INE440G01017
 TRITURBINE,Triveni Turbine Limited,INE152M01016
 TRIVENI,Triveni Engineering & Industries Limited,INE256C01024
 TRIVENIPT,Triveni Power Transmission Limited,INE2WKE01011
-TRU,TruCap Finance Limited,INE615R01029
 TRUALT,TruAlt Bioenergy Limited,INE0MWH01014
 TSFINV,TSF INVESTMENTS LIMITED,INE202Z01029
 TTKHLTCARE,TTK Healthcare Limited,INE910C01018
