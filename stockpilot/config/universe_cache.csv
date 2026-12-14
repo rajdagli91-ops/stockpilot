@@ -43,6 +43,7 @@ ACGL,Automobile Corporation of Goa Limited,INE451C01013
 ACI,Archean Chemical Industries Limited,INE128X01021
 ACL,Andhra Cements Limited,INE666E01020
 ACMESOLAR,Acme Solar Holdings Limited,INE622W01025
+ACSTECH,ACS Technologies Limited,INE366C01021
 ACUTAAS,Acutaas Chemicals Limited,INE00FF01025
 ADANIENSOL,Adani Energy Solutions Limited,INE931S01010
 ADANIENT,Adani Enterprises Limited,INE423A01024
@@ -96,6 +97,7 @@ AJOONI,Ajooni Biotech Limited,INE820Y01021
 AKASH,Akash Infra-Projects Limited,INE737W01013
 AKCAPIT,AK Capital Services Limited,INE701G01012
 AKG,Akg Exim Limited,INE00Y801016
+AKI,AKI India Limited,INE642Z01026
 AKSHAR,Akshar Spintex Limited,INE256Z01025
 AKSHARCHEM,AksharChem India Limited,INE542B01011
 AKUMS,Akums Drugs and Pharmaceuticals Limited,INE09XN01023
@@ -166,6 +168,7 @@ ARDEE,Ardee Industries Limited,INE0XNF01022
 ARE&M,Amara Raja Energy & Mobility Limited,INE885A01032
 ARFIN,Arfin India Limited,INE784R01023
 ARHAM,Arham Technologies Limited,INE0L2Y01011
+ARIES,Aries Agro Limited,INE298I01015
 ARIHANT,Arihant Foundations & Housing Limited,INE413D01011
 ARIHANTCAP,Arihant Capital Markets Limited,INE420B01036
 ARIHANTSUP,Arihant Superstructures Limited,INE643K01018
@@ -335,6 +338,7 @@ BIRLACABLE,Birla Cable Limited,INE800A01015
 BIRLACORPN,Birla Corporation Limited,INE340A01012
 BIRLAMONEY,Aditya Birla Money Limited,INE865C01022
 BIRLANU,BirlaNu Limited,INE557A01011
+BIRLAPREC,Birla Precision Technologies Limited,INE372E01025
 BLACKBUCK,BLACKBUCK LIMITED,INE0UIZ01018
 BLACKROSE,Black Rose Inds. Limited,INE761G01016
 BLAL,BEML Land Assets Limited,INE0N7W01012
@@ -345,6 +349,7 @@ BLKASHYAP,B. L. Kashyap and Sons Limited,INE350H01032
 BLS,BLS International Services Limited,INE153T01027
 BLSE,BLS E-Services Limited,INE0NLT01028
 BLSPOLY,BLS Polymers Limited,INE0ZCQ01019
+BLUECHIP,Blue Chip India Limited,INE657B01025
 BLUECLOUDS,Blue Cloud Softech Solutions Limited,INE373T01047
 BLUECOAST,Blue Coast Hotels Limited,INE472B01011
 BLUEDART,Blue Dart Express Limited,INE233B01017
@@ -383,6 +388,7 @@ BSOFT,BIRLASOFT LIMITED,INE836A01035
 BTML,Bodhi Tree Multimedia Limited,INE0EEJ01023
 BTTL,Bhilwara Technical Textiles Limited,INE274K01012
 BUILDPRO,Shankara Buildpro Limited,INE24OJ01029
+BURNPUR,Burnpur Cement Limited,INE817H01022
 BUTTERFLY,Butterfly Gandhimathi Appliances Limited,INE295F01017
 BVCL,Barak Valley Cements Limited,INE139I01011
 BYKE,The Byke Hospitality Ltd,INE319B01014
@@ -498,6 +504,7 @@ CUB,City Union Bank Limited,INE491A01021
 CUMMINSIND,Cummins India Limited,INE298A01020
 CUPID,Cupid Limited,INE509F01029
 CURAA,Cura Technologies Limited,INE117B01020
+CYBERMEDIA,Cyber Media (India) Limited,INE278G01037
 CYBERTECH,Cybertech Systems And Software Limited,INE214A01019
 CYIENT,Cyient Limited,INE136B01020
 CYIENTDLM,Cyient DLM Limited,INE055S01018
@@ -561,6 +568,7 @@ DIFFNKG,Diffusion Engineers Limited,INE184O01015
 DIGIDRIVE,Digidrive Distributors Limited,INE0PSC01024
 DIGISPICE,DiGiSPICE Technologies Limited,INE927C01020
 DIGITIDE,Digitide Solutions Limited,INE0U4701011
+DIGJAMLMTD,Digjam Limited,INE731U01028
 DISAQ,Disa India Limited,INE131C01011
 DISHTV,Dish TV India Limited,INE836F01026
 DIVGIITTS,Divgi Torqtransfer Systems Limited,INE753U01022
@@ -642,7 +650,6 @@ ENERGYDEV,Energy Development Company Limited,INE306C01019
 ENGINERSIN,Engineers India Limited,INE510A01028
 ENIL,Entertainment Network (India) Limited,INE265F01028
 ENKEIWHEL,Enkei Wheels (India) Limited,INE130L01014
-ENNATURE,Ennature Bio Pharma Limited,INE2WCT01016
 ENRIN,Siemens Energy India Limited,INE1NPP01017
 ENTERO,Entero Healthcare Solutions Limited,INE010601016
 EPACK,EPACK Durable Limited,INE0G5901015
@@ -750,6 +757,7 @@ GFLLIMITED,GFL Limited,INE538A01037
 GHCL,GHCL Limited,INE539A01019
 GHCLTEXTIL,GHCL Textiles Limited,INE0PA801013
 GICHSGFIN,GIC Housing Finance Limited,INE289B01019
+GICL,Globe International Carriers Limited,INE947T01022
 GICRE,General Insurance Corporation of India,INE481Y01014
 GILLANDERS,Gillanders Arbuthnot & Company Limited,INE047B01011
 GILLETTE,Gillette India Limited,INE322A01010
@@ -832,6 +840,7 @@ GUJALKALI,Gujarat Alkalies and Chemicals Limited,INE186A01019
 GUJAPOLLO,Gujarat Apollo Industries Limited,INE826C01016
 GUJENERGY,GUJARAT ENERGY LIMITED,INE844O01030
 GUJTHEM,Gujarat Themis Biosyn Limited,INE942C01045
+GUJVICTORY,Gujarat Victory Forgings Limited,INE2CH301028
 GULFOILLUB,Gulf Oil Lubricants India Limited,INE635Q01029
 GULFPETRO,GP Petroleums Limited,INE586G01017
 GULPOLY,Gulshan Polyols Limited,INE255D01024
@@ -922,6 +931,7 @@ HUHTAMAKI,Huhtamaki India Limited,INE275B01026
 HYBRIDFIN,Hybrid Financial Services Limited,INE965B01022
 HYUNDAI,Hyundai Motor India Limited,INE0V6F01027
 IBULLSLTD,Indiabulls Limited,INE126M01010
+ICDSLTD,ICDS Limited,INE613B01010
 ICEMAKE,Ice Make Refrigeration Limited,INE520Y01019
 ICICIAMC,ICICI Prudential Asset Management Company Limited,INE346A01027
 ICICIBANK,ICICI Bank Limited,INE090A01021
@@ -1118,9 +1128,9 @@ KANANIIND,Kanani Industries Limited,INE879E01037
 KANCHI,Kanchi Karpooram Limited,INE081G01019
 KANCOTEA,Kanco Tea & Industries Limited,INE398L01017
 KANOHAR,Kanohar Electricals Limited,INE877D01025
+KANORICHEM,Kanoria Chemicals & Industries Limited,INE138C01024
 KANPRPLA,Kanpur Plastipack Limited,INE694E01014
 KANSAINER,Kansai Nerolac Paints Limited,INE531A01024
-KAPSTON,Kapston Services Limited,INE542Z01036
 KARAMTARA,Karamtara Engineering Limited,INE590T01012
 KARMAENG,Karma Energy Limited,INE725L01011
 KARURVYSYA,Karur Vysya Bank Limited,INE036D01028
@@ -1215,6 +1225,7 @@ LALITHAA,Lalithaa Jewellery Mart Limited,INE0K9O01026
 LALPATHLAB,Dr. Lal Path Labs Ltd.,INE600L01024
 LAMBODHARA,Lambodhara Textiles Limited,INE112F01022
 LANCER,Lancer Container Lines Limited,INE359U01028
+LANCORHOL,Lancor Holdings Limited,INE572G01025
 LANDMARK,Landmark Cars Limited,INE559R01029
 LAOPALA,La Opala RG Limited,INE059D01020
 LASERPOWER,Laser Power & Infra Limited,INE17IR01028
@@ -1296,6 +1307,7 @@ MAMATA,Mamata Machinery Limited,INE0TO701015
 MANAKALUCO,Manaksia Aluminium Company Limited,INE859Q01017
 MANAKCOAT,Manaksia Coated Metals & Industries Limited,INE830Q01018
 MANAKSIA,Manaksia Limited,INE015D01022
+MANAKSTEEL,Manaksia Steels Limited,INE824Q01011
 MANALIPETC,Manali Petrochemicals Limited,INE201A01024
 MANAPPURAM,Manappuram Finance Limited,INE522D01027
 MANBA,Manba Finance Limited,INE939X01013
@@ -1347,6 +1359,7 @@ MEDPLUS,Medplus Health Services Limited,INE804L01022
 MEESHO,Meesho Limited,INE0VDM01015
 MEGASTAR,Megastar Foods Limited,INE00EM01016
 MEIL,Mangal Electrical Industries Limited,INE0PKD01011
+MENNPIS,Menon Pistons Limited,INE650G01029
 MENONBE,Menon Bearings Limited,INE071D01033
 MERCANTILE,Mercantile Ventures Limited,INE689O01013
 MERCURYEV,Mercury Ev-Tech Limited,INE763M01028
@@ -1380,6 +1393,7 @@ MOBIKWIK,One Mobikwik Systems Limited,INE0HLU01028
 MODINATUR,Modi Naturals Limited,INE537F01012
 MODIRUBBER,Modi Rubber Limited,INE832A01018
 MODIS,Modis Navnirman Limited,INE0L0L01012
+MODISONLTD,MODISON LIMITED,INE737D01021
 MODTHREAD,Modern Threads (India) Limited,INE794W01014
 MOHITE,Mohite Industries Limited,INE154B01023
 MOHITIND,Mohit Industries Limited,INE954E01012
@@ -1539,7 +1553,6 @@ ONIXSOLAR,Onix Solar Energy Limited,INE173M01012
 ONMOBILE,OnMobile Global Limited,INE809I01019
 OPTIEMUS,Optiemus Infracom Limited,INE350C01017
 ORBTEXP,Orbit Exports Limited,INE231G01010
-ORCHASP,Orchasp Limited,INE215B01022
 ORCHPHARMA,Orchid Pharma Limited,INE191A01027
 ORICONENT,Oricon Enterprises Limited,INE730A01022
 ORIENTALTL,Oriental Trimex Limited,INE998H01012
@@ -1735,6 +1748,7 @@ RAYMONDLSL,Raymond Lifestyle Limited,INE02ID01020
 RAYMONDREL,Raymond Realty Limited,INE1SY401010
 RBA,Restaurant Brands Asia Limited,INE07T201019
 RBLBANK,RBL Bank Limited,INE976G01028
+RBZJEWEL,RBZ Jewellers Limited,INE0PEQ01016
 RCF,Rashtriya Chemicals and Fertilizers Limited,INE027A01015
 RECLTD,REC Limited,INE020B01018
 REDINGTON,Redington Limited,INE891D01026
@@ -1896,7 +1910,6 @@ SFL,Sheela Foam Limited,INE916U01025
 SGFIN,SG Finserve Limited,INE618R01015
 SGIL,Synergy Green Industries Limited,INE00QT01015
 SGL,STL Global Limited,INE353H01010
-SGLRES,SGL Resources Limited,INE967B01028
 SGMART,SG Mart Limited,INE385F01024
 SGRL,Shree Ganesh Remedies Limited,INE414Y01015
 SHADOWFAX,Shadowfax Technologies Limited,INE12UN01015
@@ -2021,9 +2034,11 @@ SPLPETRO,Supreme Petrochem Limited,INE663A01033
 SPMLINFRA,SPML Infra Limited,INE937A01023
 SPORTKING,Sportking India Limited,INE885H01029
 SRD,Shankar Lal Rampal Dye-Chem Limited,INE01NE01012
+SREEL,Sreeleathers Limited,INE099F01013
 SRF,SRF Limited,INE647A01010
 SRGHFL,SRG Housing Finance Limited,INE559N01010
 SRHHYPOLTD,Sree Rayalaseema Hi-Strength Hypo Limited,INE917H01012
+SRIKPRIND,Sri KPR Industries Limited,INE009C01019
 SRIT,SRIT India Limited,INE307K01028
 SRM,SRM Contractors Limited,INE0R6Z01013
 SRTL,Shree Ram Twistex Limited,INE19GK01015
@@ -2124,6 +2139,7 @@ TAJGVK,Taj GVK Hotels & Resorts Limited,INE586B01026
 TALBROAUTO,Talbros Automotive Components Limited,INE187D01029
 TAMBOLIIN,Tamboli Industries Limited,INE864J01012
 TANAA,Taneja Aerospace & Aviation Limited,INE692C01020
+TANFACIND,Tanfac Industries Limited,INE639B01023
 TANLA,Tanla Platforms Limited,INE483C01032
 TARACHAND,Tara Chand InfraLogistic Solutions Limited,INE555Z01020
 TARC,TARC Limited,INE0EK901012
@@ -2204,6 +2220,7 @@ TOLINS,Tolins Tyres Limited,INE0RWQ01014
 TONBO,Tonbo Imaging India Limited,INE0LDG01026
 TORNTPHARM,Torrent Pharmaceuticals Limited,INE685A01028
 TORNTPOWER,Torrent Power Limited,INE813H01021
+TOTAL,Total Transport Systems Limited,INE336X01012
 TOUCHWOOD,Touchwood Entertainment Limited,INE486Y01013
 TOYAMSL,Toyam Sports Limited,INE457P01020
 TPHQ,Teamo Productions HQ Limited,INE065J01024
@@ -2284,6 +2301,7 @@ VADILENT,Vadilal Enterprises Limited,INE693D01018
 VAIBHAVGBL,Vaibhav Global Limited,INE884A01027
 VAISHALI,Vaishali Pharma Limited,INE972X01022
 VAKRANGEE,Vakrangee Limited,INE051B01021
+VALIANTLAB,Valiant Laboratories Limited,INE0JWS01017
 VALIANTORG,Valiant Organics Limited,INE565V01010
 VAML,Vedanta Aluminium Metal Limited,INE1CDF01017
 VARDHACRLC,Vardhman Acrylics Limited,INE116G01013
